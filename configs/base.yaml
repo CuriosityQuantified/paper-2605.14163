@@ -1,0 +1,31 @@
+# §3 — Committee Protocol Π_{k,m,r} hyperparameters
+
+# §3: "samples k candidate actions from the proposer harness"
+k: 8
+
+# §3: "applies m independent critic calls per candidate"
+m: 5
+
+# §3: "r comparator votes per pair"
+r: 5
+
+# §4, Assumption 1: minimum coverage probability
+alpha: 0.3
+
+# §4, Assumption 2: critic rejection edge for unsound actions
+beta: 0.7
+
+# §4, Assumption 2: comparator preference edge
+sigma: 0.2
+
+# §3, Definition 1: maximum trajectory depth (rank bound)
+rank_bound: 5
+
+# Task configuration
+num_actions: 10
+soundness_rate: 0.3
+
+# Simulation configuration
+num_tasks: 100
+num_trials_per_task: 10
+seed: 42
